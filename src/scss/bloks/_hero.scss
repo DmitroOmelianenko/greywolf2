@@ -1,44 +1,335 @@
+
 @use "../variebles";
 
+// ========================================
+// HERO SECTION
+// ========================================
+
 .hero {
+  position: relative;
+
   display: flex;
   align-items: center;
-  justify-content: center;
-  color: white;
-  margin-top: -120px;
-  height: 700px;
-  background-image: url("../../../public/img/background.webp");
+
+  min-height: 100svh;
+  box-sizing: border-box;
+
+  padding: 150px 0 88px;
+
+  color: #fff;
+  font-family: var(--podkova-font);
+
+  background-color: #1c1d1c;
+
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(20, 21, 20, 0.96) 0%,
+      rgba(20, 21, 20, 0.88) 38%,
+      rgba(20, 21, 20, 0.52) 68%,
+      rgba(20, 21, 20, 0.20) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(20, 21, 20, 0.55),
+      transparent 35%
+    ),
+    url("/img/background.jpg");
+
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
-  background-color: var(--background-color);
-  padding: 100px 0;
-  font-family: var(--podkova-font);
-  padding-top: 300px;
 
-  @media screen and (min-width: 1200px) {
-    padding-top: 200px;
-    height: 800px;
+  overflow: hidden;
 
+  // Inner container
+  &__inner {
+    width: min(100% - 48px, 1320px);
+    margin-inline: auto;
   }
 
+  // Content
+  &__content {
+    position: relative;
+    max-width: 720px;
+    z-index: 1;
+  }
+
+  // Small label above title
+  &__eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin: 0 0 26px;
+
+    color: #f2c500;
+
+    font-family: var(--montserrat-font, sans-serif);
+    font-size: 12px;
+    font-weight: 700;
+
+    letter-spacing: 3px;
+    text-transform: uppercase;
+
+    span {
+      display: inline-block;
+      width: 32px;
+      height: 1px;
+      background-color: #f2c500;
+    }
+  }
+
+  // Main heading
   &__title {
-     font-size: 35px;
+    margin: 0 0 28px;
+
+    font-family: var(--montserrat-font, sans-serif);
+    font-size: clamp(42px, 6vw, 76px);
+    font-weight: 800;
+
+    line-height: 1.08;
+    letter-spacing: -2px;
+
+    color: #fff;
+
+    span {
+      display: block;
+      color: #f2c500;
+    }
+  }
+
+  // Main description
+  &__description {
+    max-width: 580px;
+
+    margin: 0 0 22px;
+
+    color: rgba(255, 255, 255, 0.88);
+
+    font-size: 20px;
+    line-height: 1.55;
+  }
+
+  // Memorial text
+  &__memorial {
+    max-width: 610px;
+
+    margin: 0 0 22px;
+    padding-left: 18px;
+
+    border-left: 2px solid #f2c500;
+
+    color: rgba(255, 255, 255, 0.72);
+
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  // Closing phrase
+  &__closing {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    margin: 0;
+
+    color: rgba(255, 255, 255, 0.82);
+
+    font-size: 16px;
+    line-height: 1.5;
+
+    strong {
+      color: #fff;
+      font-weight: 700;
+    }
+  }
+
+  // Buttons
+  &__actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 16px;
+
+    margin-top: 36px;
+  }
+
+  &__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 52px;
+    padding: 0 26px;
+
+    box-sizing: border-box;
+
+    font-family: var(--montserrat-font, sans-serif);
+    font-size: 13px;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition:
+      background-color 0.25s ease,
+      border-color 0.25s ease,
+      color 0.25s ease;
+
+    &--primary {
+      background-color: #f2c500;
+      border: 1px solid #f2c500;
+
+      color: #202020;
+
+      &:hover {
+        background-color: transparent;
+        color: #f2c500;
+      }
+    }
+
+    &--secondary {
+      gap: 12px;
+
+      background-color: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.4);
+
+      color: #fff;
+
+      span {
+        font-size: 17px;
+        transition: transform 0.2s ease;
+      }
+
+      &:hover {
+        border-color: #f2c500;
+        color: #f2c500;
+
+        span {
+          transform: translate(3px, -3px);
+        }
+      }
+    }
   }
 }
 
-.hero__description {
-  max-width: 600px;
+// ========================================
+// TABLET
+// ========================================
+
+@media (max-width: 1024px) {
+  .hero {
+    background-image:
+      linear-gradient(
+        90deg,
+        rgba(20, 21, 20, 0.94),
+        rgba(20, 21, 20, 0.72)
+      ),
+      url("/img/background.jpg");
+
+    &__content {
+      max-width: 660px;
+    }
+  }
 }
 
-.hero__logo {
-  border-radius: 20px;
+// ========================================
+// MOBILE
+// ========================================
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 100svh;
+
+    padding: 120px 0 64px;
+
+    background-position: 60% center;
+
+    background-image:
+      linear-gradient(
+        90deg,
+        rgba(20, 21, 20, 0.94),
+        rgba(20, 21, 20, 0.76)
+      ),
+      linear-gradient(
+        0deg,
+        rgba(20, 21, 20, 0.55),
+        transparent 50%
+      ),
+      url("/img/background.jpg");
+
+    &__inner {
+      width: calc(100% - 36px);
+    }
+
+    &__eyebrow {
+      margin-bottom: 22px;
+      font-size: 10px;
+      letter-spacing: 2px;
+    }
+
+    &__title {
+      margin-bottom: 24px;
+
+      font-size: clamp(38px, 11vw, 58px);
+      letter-spacing: -1.5px;
+    }
+
+    &__description {
+      font-size: 17px;
+    }
+
+    &__memorial {
+      font-size: 15px;
+    }
+
+    &__closing {
+      font-size: 15px;
+    }
+
+    &__actions {
+      align-items: stretch;
+      flex-direction: column;
+      gap: 12px;
+
+      margin-top: 28px;
+    }
+
+    &__button {
+      width: 100%;
+      min-height: 50px;
+    }
+  }
 }
 
-.hero__text {
-  background-color: var(--background-color);
-  outline: solid yellow 2px;
-  border-radius: 10px;
-  padding: 10px 20px;
-  margin-left: auto;
+// ========================================
+// SMALL MOBILE
+// ========================================
+
+@media (max-width: 380px) {
+  .hero {
+    &__title {
+      font-size: 36px;
+    }
+
+    &__description {
+      font-size: 16px;
+    }
+
+    &__actions {
+      margin-top: 24px;
+    }
+  }
+}
+
+// ========================================
+// REDUCED MOTION
+// ========================================
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__button,
+  .hero__button span {
+    transition: none;
+  }
 }

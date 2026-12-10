@@ -1,95 +1,373 @@
-@use "../variebles.scss";
-@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+
+@use "../variebles";
+
+// ========================================
+// GALLERY
+// ========================================
 
 .galery {
-  padding: 60px 0;
-  background-color: #f5f5f5;
+  --gallery-dark: #202120;
+  --gallery-accent: #f2c500;
+  --gallery-light: #f0f0ec;
+
+  padding: clamp(64px, 8vw, 110px) 0;
+
+  background-color: var(--gallery-light);
+  color: var(--gallery-dark);
+
+  // Section heading
+  &__inner {
+    width: min(100% - 48px, 1240px);
+    margin-inline: auto;
+  }
+
+  &__heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+
+    gap: 40px;
+
+    margin-bottom: 42px;
+  }
+
+  &__eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin: 0 0 16px;
+
+    color: #777;
+
+    font-family: var(--montserrat-font, sans-serif);
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+  }
+
+  &__eyebrow::before {
+    content: "";
+
+    width: 28px;
+    height: 3px;
+
+    background-color: var(--gallery-accent);
+  }
 
   &__title {
-    text-align: center;
-    font-size: 32px;
-    margin-bottom: 40px;
-    color: #333;
-    font-family: "Great Vibes", cursive;
-    font-size: 50px;
-    font-weight: 400;
+    margin: 0;
+
+    font-family: var(--montserrat-font, sans-serif);
+    font-size: clamp(42px, 6vw, 68px);
+    font-weight: 800;
+
+    line-height: 1;
+    letter-spacing: -2px;
+
+    span {
+      color: #a18400;
+    }
   }
+
+  &__description {
+    max-width: 400px;
+
+    margin: 0;
+    padding-bottom: 4px;
+
+    color: #666;
+
+    font-family: var(--podkova-font);
+    font-size: 18px;
+    line-height: 1.6;
+  }
+
+  // ========================================
+  // SLIDER
+  // ========================================
 
   &__container {
     position: relative;
-    max-width: 900px;
-    margin: 0 auto;
-    background-color: white;
-    border-radius: 12px;
+
+    width: 100%;
+
+    background-color: var(--gallery-dark);
+
+    border: 1px solid rgba(0, 0, 0, 0.12);
+
+    box-shadow:
+      0 18px 45px rgba(0, 0, 0, 0.10);
+
     overflow: hidden;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
   }
 
   &__images {
-   position: relative;
-  width: 100%;
-  height: 500px;
-  overflow: hidden;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  background-color: #000 !important; // чорний фон, навіть якщо JS вставить інше
+    position: relative;
+
+    width: 100%;
+    height: clamp(380px, 55vw, 660px);
+
+    background-color: #191a19;
+
+    overflow: hidden;
+
+    &::after {
+      content: "";
+
+      position: absolute;
+      inset: 60% 0 0;
+
+      background: linear-gradient(
+        to bottom,
+        transparent,
+        rgba(0, 0, 0, 0.22)
+      );
+
+      pointer-events: none;
+      z-index: 2;
+    }
   }
 
   &__image {
-   position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  max-width: 100%;
-  max-height: 100%;
-  width: auto;
-  height: auto;
-  object-fit: contain;
-  background: transparent; // 👈 не дозволяє зображенню мати фон
-  border-radius: 6px;
-  opacity: 0;
-  transition: opacity 0.6s ease;
-  z-index: 0;
+    position: absolute;
+    inset: 0;
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    padding: 16px;
+
+    box-sizing: border-box;
+
+    object-fit: contain;
+    object-position: center;
+
+    opacity: 0;
+    visibility: hidden;
+
+    z-index: 0;
+
+    transition:
+      opacity 0.45s ease,
+      visibility 0.45s ease;
 
     &.active {
       opacity: 1;
+      visibility: visible;
       z-index: 1;
     }
   }
 
+  // ========================================
+  // SLIDER BUTTONS
+  // ========================================
+
   .buttons {
     position: absolute;
-    top: 50%;
-    left: 0;
-    right: 0;
-    transform: translateY(-50%);
-    z-index: 2;
+
+    right: 24px;
+    bottom: 24px;
+
+    z-index: 3;
+
     display: flex;
-    justify-content: space-between;
-    padding: 0 25px;
-    pointer-events: none;
+    align-items: center;
+    gap: 10px;
   }
 
   .button__left,
   .button__right {
-    background: rgba(0, 0, 0, 0.5);
-    color: white;
-    border: none;
-    width: 50px;
-    height: 50px;
-    cursor: pointer;
-    border-radius: 50%;
-    font-size: 24px;
     display: flex;
     align-items: center;
     justify-content: center;
-    transition: background-color 0.3s ease, transform 0.2s ease;
-    pointer-events: auto;
+
+    width: 50px;
+    height: 50px;
+
+    padding: 0;
+
+    color: #fff;
+    background-color: rgba(32, 33, 32, 0.88);
+
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 2px;
+
+    cursor: pointer;
+
+    transition:
+      background-color 0.2s ease,
+      color 0.2s ease,
+      border-color 0.2s ease;
+
+    svg {
+      display: block;
+      width: 22px;
+      height: 22px;
+    }
 
     &:hover {
-      background-color: rgba(0, 0, 0, 0.8);
-      transform: scale(1.1);
+      color: var(--gallery-dark);
+      background-color: var(--gallery-accent);
+      border-color: var(--gallery-accent);
     }
+
+    &:active {
+      transform: scale(0.96);
+    }
+  }
+
+  // ========================================
+  // FOOTER LABEL
+  // ========================================
+
+  &__footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 16px;
+
+    margin-top: 18px;
+
+    color: #888;
+
+    font-family: var(--montserrat-font, sans-serif);
+    font-size: 10px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+  }
+}
+
+// ========================================
+// TABLET
+// ========================================
+
+@media (max-width: 900px) {
+  .galery {
+    &__heading {
+      gap: 24px;
+    }
+
+    &__description {
+      max-width: 330px;
+      font-size: 16px;
+    }
+
+    &__images {
+      height: 480px;
+    }
+  }
+}
+
+// ========================================
+// MOBILE
+// ========================================
+
+@media (max-width: 650px) {
+  .galery {
+    padding: 64px 0;
+
+    &__inner {
+      width: calc(100% - 32px);
+    }
+
+    &__heading {
+      flex-direction: column;
+      align-items: flex-start;
+
+      gap: 18px;
+
+      margin-bottom: 28px;
+    }
+
+    &__eyebrow {
+      font-size: 10px;
+      letter-spacing: 1.5px;
+    }
+
+    &__title {
+      font-size: 48px;
+    }
+
+    &__description {
+      max-width: 100%;
+      font-size: 16px;
+    }
+
+    &__images {
+      height: clamp(320px, 105vw, 460px);
+    }
+
+    &__image {
+      padding: 8px;
+    }
+
+    .buttons {
+      right: 14px;
+      bottom: 14px;
+      gap: 8px;
+    }
+
+    .button__left,
+    .button__right {
+      width: 44px;
+      height: 44px;
+
+      svg {
+        width: 20px;
+        height: 20px;
+      }
+    }
+
+    &__footer {
+      margin-top: 14px;
+      font-size: 8px;
+      letter-spacing: 1px;
+    }
+  }
+}
+
+// ========================================
+// SMALL MOBILE
+// ========================================
+
+@media (max-width: 380px) {
+  .galery {
+    &__title {
+      font-size: 42px;
+    }
+
+    &__images {
+      height: 320px;
+    }
+
+    &__footer {
+      font-size: 7px;
+    }
+  }
+}
+
+// ========================================
+// ACCESSIBILITY
+// ========================================
+
+.galery {
+  .button__left:focus-visible,
+  .button__right:focus-visible {
+    outline: 2px solid #f2c500;
+    outline-offset: 4px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .galery__image,
+  .galery .button__left,
+  .galery .button__right {
+    transition: none;
   }
 }

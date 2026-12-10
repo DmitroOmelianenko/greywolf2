@@ -1,392 +1,357 @@
+
 @use "../variebles";
 
-.header { 
+// ========================================
+// HEADER
+// ========================================
+
+:root {
+  --header-height: 76px;
+  --header-background: rgba(31, 32, 31, 0.94);
+  --header-border: rgba(255, 255, 255, 0.09);
+  --header-accent: #f2c500;
+}
+
+.header {
   position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 64px; /* 🔹 стабільна висота */
-  display: flex; /* 🔹 щоб вирівняти елементи */
-  align-items: center; /* 🔹 по вертикалі */
-  justify-content: space-between; /* 🔹 або інше, залежно від дизайну */
-
-  box-sizing: border-box;
-  font-family: var(--podkova-font);
-
-  /* фон і ефекти */
-  background-color: rgba(60, 60, 60, 0.8); /* сірий, напівпрозорий */
-  backdrop-filter: blur(6px);
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
-
+  inset: 0 0 auto;
   z-index: 1000;
-  transition: background-color 0.3s ease, box-shadow 0.3s ease;
 
-
-  /* 🔹 для iPhone (не дає “стрибу” при notch-зоні) */
+  width: 100%;
+  height: calc(var(--header-height) + env(safe-area-inset-top, 0px));
   padding-top: env(safe-area-inset-top, 0px);
 
-  @media screen and (min-width: 1200px) {
-    padding: 0 24px;
-  }
-}
+  box-sizing: border-box;
 
+  background: var(--header-background);
+  border-bottom: 1px solid var(--header-border);
 
-/* Мобільна адаптація */
-@media (max-width: 768px) {
-  header {
-    backdrop-filter: blur(10px);
-  }
-}
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
 
-.flex {
+  transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease;
+
+  &__inner {
+    width: min(100% - 48px, 1320px);
+    height: var(--header-height);
+
+    margin-inline: auto;
+
     display: flex;
     align-items: center;
     justify-content: space-between;
-}
+  }
 
-.header__list {
+  // Logo
+  &__logo-link {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+  }
+
+  &__logo {
+    display: block;
+
+    width: 48px;
+    height: 48px;
+
+    object-fit: contain;
+    border-radius: 50%;
+  }
+
+  // Navigation
+  &__nav {
+    margin-left: auto;
+  }
+
+  &__panel {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+  }
+
+  &__list {
+    display: flex;
+    align-items: center;
+    gap: clamp(18px, 2.2vw, 32px);
+
+    padding: 0;
+    margin: 0;
+
     list-style: none;
-  display: flex;
-  gap: 20px; /* reduced spacing on desktop per request */
+  }
+
+  &__item {
     margin: 0;
     padding: 0;
-}
-
-.header__logo {
-     border-radius:50%;
-     width: 50px;
-     height: 50px;
-     
-     @media screen and (min-width: 1200px) {
-        width: 60px;
-        height: 60px;
-     }
-     
-}
-
- 
-
-.header__burger {
-  display: none;
-  background: transparent;
-  border: 0;
-  padding: 8px;
-  margin-right: 8px;
-  cursor: pointer;
-}
-.header__burger-icon {
-  width: 28px;
-  height: 28px;
-  color: var(--text-color);
-  transition: transform 0.25s ease, opacity 0.2s ease;
-}
-.header__burger.open .header__burger-icon {
-  transform: rotate(90deg) scale(1.05);
-}
-
-/* Desktop default for nav is provided by layout; avoid forcing display that
-  can override mobile behavior. Specific display is handled in media
-  queries and via the `.open` class on the nav. */
-
-/* Give the nav some horizontal breathing room on larger screens */
-.header__nav {
-  padding-left: 12px;
-  padding-right: 12px;
-}
-
-.header__panel {
-  position: relative;
-  display: flex;
-
-
-  width: 100%;
-  padding: 8px 12px;
-  background: transparent;
-  border-radius: 8px;
-}
-
-
-
-.header__link {
-  color: var(--text-color);
-  text-decoration: none;
-  font-weight: 500;
-  font-size: 1rem;
-  display: inline-block;
-  transition: color 0.2s ease, background 0.2s ease;
-}
-
-
-
-/* Mobile: full-screen overlay + centered panel */
-@media (max-width: 768px) {
-  .header__burger { display: inline-flex; }
-
-  .header__nav {
-    position: fixed;
-    inset: 0; /* cover entire viewport */
-    display: none;
-    z-index: 1200;
-    /* panel will start at top and stretch full viewport */
-    align-items: flex-start;
-    justify-content: flex-start;
   }
 
-  .header__nav.open { display: flex; 
-  
-    
-  }
-
-  /* Panel sits above the dim overlay and contains the link list */
-  /* make the panel occupy the whole viewport on mobile to avoid shifting */
-  .header__nav .header__panel {
+  &__link {
     position: relative;
-    width: 100%;
-    background: rgba(12,12,12,0.96);
+
+    display: inline-block;
+
+    padding-block: 10px;
+
     color: var(--text-color);
-    border-radius: 0;
-    padding: calc(env(safe-area-inset-top, 20px) + 36px) 18px 18px; /* room for close */
-    box-shadow: none;
-    backdrop-filter: none;
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
-    z-index: 1250; /* ensure panel sits above overlay */
-    box-sizing: border-box;
-    overflow-y: auto;
+    font-family: var(--podkova-font);
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+
+    transition: color 0.2s ease;
+
+    &::after {
+      content: "";
+
+      position: absolute;
+      left: 0;
+      bottom: 4px;
+
+      width: 100%;
+      height: 2px;
+
+      background: var(--header-accent);
+
+      transform: scaleX(0);
+      transform-origin: left;
+
+      transition: transform 0.25s ease;
+    }
+
+    &:hover::after,
+    &:focus-visible::after {
+      transform: scaleX(1);
+    }
+
+    &:hover {
+      color: #fff;
+    }
   }
 
-  .header__nav .header__list {
-    display: flex;
-    flex-direction: column;
-    gap: 24px; /* increased vertical spacing for mobile panel */
-    padding: 0 12px;
-    margin: 0;
-    align-items: stretch;
-    width: 100% !important; /* full-bleed list */
-    max-width: none !important;
+  // Main action
+  &__cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 42px;
+    padding: 0 22px;
+
+    background: var(--header-accent);
+    color: #202020;
+
+    border: 1px solid var(--header-accent);
+    border-radius: 3px;
+
+    font-size: 14px;
+    font-weight: 700;
+    font-family: inherit;
+    text-decoration: none;
+    white-space: nowrap;
+
+    transition:
+      background-color 0.2s ease,
+      color 0.2s ease,
+      border-color 0.2s ease;
+
+    &:hover {
+      background: transparent;
+      color: var(--header-accent);
+    }
   }
 
-  .header__nav .header__list .header__link {
+  // Burger button
+  &__burger {
+    display: none;
+
+    width: 44px;
+    height: 44px;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 8px;
+
     color: var(--text-color);
-    font-size: 1.05rem;
-    text-align: center;
-    padding: 12px 10px; /* bigger touch targets */
+    background: transparent;
+    border: 1px solid var(--header-border);
+    border-radius: 3px;
+
+    cursor: pointer;
   }
 
+  &__burger-icon {
+    display: block;
+    width: 25px;
+    height: 25px;
 
-  /* ensure each list item fills the available width inside the panel */
-  .header__nav .header__list .header__item {
-    width: 100%;
+    transition: transform 0.25s ease;
   }
-}
 
-/* Mobile modal styles (single modal appended to body) */
-.mobile-modal { display: none; }
-.mobile-modal.open { display: block; }
-.mobile-modal__backdrop {
-  position: fixed;
-  inset: 0;
-  background: rgba(0,0,0,0.56);
-  z-index: 1200;
-}
-.mobile-modal__content {
-  position: fixed;
-  left: 50%;
-  top: 50%;
-  transform: translate(-50%, -50%);
-  width: 92%;
-  max-width: 440px;
-  background: rgba(12,12,12,0.88);
-  color: var(--text-color);
-  border-radius: 12px;
-  padding: 20px 18px 26px;
-  z-index: 1250;
-  box-shadow: 0 18px 50px rgba(0,0,0,0.6);
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-.mobile-modal__close {
-  position: absolute;
-  top: 10px;
-  right: 10px;
-  background: transparent;
-  border: 0;
-  color: var(--text-color);
-  font-size: 24px;
-  line-height: 1;
-  cursor: pointer;
-}
-.mobile-modal__nav .header__list { display: flex; flex-direction: column; gap: 12px; align-items: center; margin: 16px 0 0; }
-.mobile-modal__nav .header__link { font-size: 1.05rem; padding: 8px 6px; display: block; width: 100%; text-align: center; }
-
-/* Ensure cloned header list in the modal has consistent width across pages */
-.mobile-modal__nav .header__list {
-  width: 100%;
-  max-width: 420px; /* constant width across pages */
-  margin: 16px auto 0;
-  align-items: stretch;
-}
-.mobile-modal__nav .header__list .header__item {
-  width: 100%;
-}
-.mobile-modal__nav .header__list .header__link {
-  display: block;
-  width: 100%;
-  padding: 12px 14px;
-}
-
-@media (min-width: 769px) {
-  .mobile-modal { display: none !important; }
-  /* Hide the modal/panel close X on desktop; keep it available on mobile */
-  .header__panel-close,
-  .mobile-modal__close {
-    display: none !important;
-    visibility: hidden;
+  &__panel-close {
+    display: none;
   }
 }
 
-/* Close button inside panel */
-.header__panel-close {
-  position: absolute;
-  top: 12px;
-  right: 12px;
-  background: transparent;
-  border: 0;
-  color: var(--text-color);
-  padding: 6px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-}
-.header__panel { position: relative; }
-.header__panel-close svg { opacity: 0.95; }
-.header__panel-close:hover { background: rgba(255,255,255,0.04); border-radius: 8px; }
-.header__panel-close:focus { outline: 2px solid rgba(255,255,255,0.12); border-radius: 8px; }
-
-/* When JS adds this class the panel is hidden (used by header__panel-close) */
-.panel--hidden {
-  display: none !important;
-  opacity: 0;
-  transform: none !important;
-}
-
-/* large close button appended to the overlay to always close the modal */
-.header__overlay-close {
-  position: fixed;
-  top: 18px;
-  right: 18px;
-  z-index: 1260;
-  background: rgba(255,255,255,0.04);
-  border: 0;
-  color: var(--text-color);
-  width: 44px;
-  height: 44px;
-  border-radius: 10px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  box-shadow: 0 6px 18px rgba(0,0,0,0.45);
-}
-.header__overlay-close:hover { background: rgba(255,255,255,0.06); }
-.header__overlay-close svg { opacity: 0.95; }
-.burger__bar {
-  display: block;
-  width: 22px;
-  height: 2px;
-  background: var(--text-color);
-  margin: 4px 0;
-  transition: transform 0.25s ease, opacity 0.2s ease;
-}
-
-/* end of header/nav base rules */
+// ========================================
+// MOBILE NAVIGATION
+// ========================================
 
 @media (max-width: 768px) {
-  .header__list { 
-    display: none; 
-    flex-direction: column; 
-    gap: 52px;
-    padding: 16px;
+  .header {
+    --header-height: 68px;
+
+    &__inner {
+      width: calc(100% - 32px);
+    }
+
+    &__logo {
+      width: 44px;
+      height: 44px;
+    }
+
+    &__burger {
+      display: inline-flex;
+    }
+
+    &__nav {
+      position: fixed;
+      inset: 0;
+
+      display: none;
+
+      z-index: 1100;
+      width: 100%;
+      height: 100vh;
+      height: 100dvh;
+
+      background: #1b1c1b;
+
+      &.open {
+        display: flex;
+      }
+    }
+
+    &__panel {
+      position: relative;
+
+      width: 100%;
+      min-height: 100vh;
+      min-height: 100dvh;
+
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+
+      gap: 32px;
+
+      padding:
+        calc(env(safe-area-inset-top, 0px) + 88px)
+        24px
+        calc(env(safe-area-inset-bottom, 0px) + 32px);
+
+      box-sizing: border-box;
+
+      overflow-y: auto;
+    }
+
+    &__panel-close {
+      position: absolute;
+      top: calc(env(safe-area-inset-top, 0px) + 18px);
+      right: 20px;
+
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+
+      width: 44px;
+      height: 44px;
+
+      padding: 10px;
+
+      color: var(--text-color);
+      background: transparent;
+
+      border: 1px solid var(--header-border);
+      border-radius: 3px;
+
+      cursor: pointer;
+
+      &:hover {
+        background: rgba(255, 255, 255, 0.06);
+      }
+    }
+
+    &__list {
+      width: min(100%, 420px);
+
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+
+      gap: 8px;
+
+      margin: 0;
+      padding: 0;
+
+      text-align: center;
+    }
+
+    &__item {
+      width: 100%;
+    }
+
+    &__link {
+      display: block;
+      width: 100%;
+
+      padding: 13px 10px;
+
+      box-sizing: border-box;
+
+      font-size: clamp(22px, 5vw, 28px);
+      text-align: center;
+
+      &::after {
+        display: none;
+      }
+
+      &:hover {
+        color: var(--header-accent);
+      }
+    }
+
+    &__cta {
+      width: min(100%, 420px);
+      min-height: 50px;
+
+      margin-top: 8px;
+
+      font-size: 16px;
+    }
   }
-  .header__burger { display: inline-flex; }
-  .header__nav.open .header__list { display: flex; background: rgba(0,0,0,0.04); top: 100%; right: 16px; min-width: 160px; border-radius: 8px; box-shadow: 0 8px 20px rgba(0,0,0,0.12); z-index: 1000; }
 }
 
-.header__link {
-    color: var(--text-color);
-    text-decoration: none;
-    font-weight: 500;
-    transition: color 0.3s ease;
-  position: relative;
-  display: inline-block;
-  text-decoration: none;
-  color: var(--text-color);
-  padding-bottom: 4px;
-  text-align: left;
+// ========================================
+// KEYBOARD ACCESSIBILITY
+// ========================================
 
-  @media screen and (max-width: 768px) {
-    width: 100%;
+.header__link:focus-visible,
+.header__cta:focus-visible,
+.header__burger:focus-visible,
+.header__panel-close:focus-visible {
+  outline: 2px solid var(--header-accent);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .header *,
+  .header *::before,
+  .header *::after {
+    transition-duration: 0.01ms !important;
   }
-
-  @media screen and (min-width: 1200px) {
-    width: 100%;
-    text-align: center;
-  }
-  
-}
-
-/* Ensure hover doesn't change text color (bootstrap may override) */
-.header__link:hover {
-  color: var(--text-color) !important;
-}
-
-/* Псевдоелемент — сама лінія */
-.header__link::after {
-   content: "";
-  position: absolute;
-  left: 0;
-  bottom: 0;
-  width: 100%;
-  height: 2px;
-  background-color: yellow;
-  transform-origin: right;
-  transition: transform 0.3s ease;
-  border-radius: 10px;
-  
-
-  @media screen and (min-width: 1200px) {
-    content: "";
-  position: absolute;
-  left: 0;
-  bottom: 0;
-  width: 100%;
-  height: 2px;
-  background-color: yellow;
-  transform: scaleX(0);
-  transform-origin: right;
-  transition: transform 0.3s ease;
-  }
-}
-
-.header_social {
-  margin-bottom: 0;
-}
-
-/* Анімація при наведенні */
-.header__link:hover::after {
-  transform: scaleX(1);
-  transform-origin: left;
-}
-
-.work__list {
-    color: white;
-    text-align: left;
-    
-}
-
-main, section:first-of-type {
-  padding-top: 264px; /* або трохи більше, якщо треба відстань */
 }
