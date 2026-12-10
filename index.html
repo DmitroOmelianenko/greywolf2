@@ -1,0 +1,2173 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gym Grey Wolf</title>
+
+  <link rel="icon" href="./favicon.ico" type="image/x-icon" />
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+    crossorigin="anonymous"
+  />
+  <script type="module" crossorigin src="/greywolf2/assets/index-Co-ZH_8u.js"></script>
+  <link rel="stylesheet" crossorigin href="/greywolf2/assets/index-D5IbfCvi.css">
+<link rel="manifest" href="/greywolf2/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/greywolf2/registerSW.js"></script></head>
+
+<body>
+
+  <!-- ================= HEADER ================= -->
+
+  <header id="header" class="header">
+    <div class="header__inner">
+
+      <a href="./index.html" class="header__logo-link">
+        <img
+          src="./img/vovklogo.webp"
+          alt="Логотип спортивного клубу Grey Wolf"
+          class="header__logo"
+          width="48"
+          height="48"
+        />
+      </a>
+
+      <nav
+        id="main-navigation"
+        class="header__nav"
+        aria-label="Головна навігація"
+      >
+        <div class="header__panel">
+
+          <button
+            type="button"
+            class="header__panel-close"
+            aria-label="Закрити меню"
+          >
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+              <path
+                d="M6 6L18 18M6 18L18 6"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+
+          <ul class="header__list">
+            <li class="header__item">
+              <a href="./index.html" class="header__link">Головна</a>
+            </li>
+            <li class="header__item">
+              <a href="#galery" class="header__link">Галерея</a>
+            </li>
+            <li class="header__item">
+              <a href="#trainers" class="header__link">Тренери</a>
+            </li>
+            <li class="header__item">
+              <a href="#price" class="header__link">Прайс</a>
+            </li>
+            <li class="header__item">
+              <a href="#history" class="header__link">Історія</a>
+            </li>
+            <li class="header__item">
+              <a href="#contacts" class="header__link">Контакти</a>
+            </li>
+          </ul>
+
+          <a href="#contacts" class="header__cta">
+            Записатися
+          </a>
+
+        </div>
+      </nav>
+
+      <button
+        type="button"
+        class="header__burger"
+        aria-label="Відкрити меню"
+        aria-controls="main-navigation"
+        aria-expanded="false"
+      >
+        <svg
+          class="header__burger-icon"
+          viewBox="0 0 24 24"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <path
+            d="M3 6h18M3 12h18M3 18h18"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+          />
+        </svg>
+      </button>
+
+    </div>
+  </header>
+
+
+  <!-- ================= HERO ================= -->
+
+  <section class="hero" id="home">
+    <div class="hero__inner">
+
+      <div class="hero__content">
+
+        <h1 class="hero__title">
+          Спортивний клуб
+          <span>Grey Wolf</span>
+        </h1>
+
+        <p class="hero__description">
+          Спортивний клуб Grey Wolf — це більше, ніж тренажерна зала,
+          це місце сили. Це простір, де гартуються тіло й дух.
+          Місце, де живе дух воїна, що надихає.
+          Залу створено в пам’ять про Сірого Володимира —
+          мого брата і героя, який загинув у війні з росією.
+          Його сила — в кожному куточку цього місця.
+          Тут ти стаєш сильнішим.
+          Тут живе памʼять.
+          Тут починається твоя перемога.
+        </p>
+
+        <div class="hero__actions">
+
+          <a href="#price" class="hero__button hero__button--primary">
+            Наші абонементи
+          </a>
+
+          <a href="#history" class="hero__button hero__button--secondary">
+            Історія клубу
+            <span aria-hidden="true">↗</span>
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ================= ENERGY ================= -->
+
+  <section class="energy">
+    <div class="energy__inner">
+
+      <div class="energy__content">
+
+        <h2 class="energy__title">
+          Ми <span>енергонезалежні (маємо власну СЕС)</span>
+        </h2>
+
+      </div>
+
+      <div class="energy__visual">
+
+        <div class="energy__icon">
+          <svg
+            viewBox="0 0 80 80"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <circle
+              cx="59"
+              cy="20"
+              r="10"
+              stroke="currentColor"
+              stroke-width="2"
+            />
+
+            <path
+              d="M59 3V0M59 40V37M76 20H79M39 20H42M71 8L74 5M44 35L47 32M71 32L74 35M44 5L47 8"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+
+            <path
+              d="M9 42H58L67 72H18L9 42Z"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linejoin="round"
+            />
+
+            <path
+              d="M25 42L29 72M42 42L39 72M12 53H61M15 63H64"
+              stroke="currentColor"
+              stroke-width="1.5"
+            />
+
+            <path
+              d="M34 72V78M26 78H43"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+          </svg>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ================= GALLERY ================= -->
+
+  <section class="galery" id="galery">
+
+    <div class="container galery__inner">
+
+      <div class="galery__heading">
+
+        <h2 class="galery__title">
+          Галерея
+        </h2>
+
+      </div>
+
+      <div class="galery__container">
+
+        <div
+          class="galery__images"
+          id="galery-slides"
+          role="group"
+          aria-label="Фотографії спортивного клубу Grey Wolf"
+        >
+
+          <img
+            src="./img/IMG_1686.jpeg"
+            alt="galery1"
+            class="galery__image active"
+            loading="eager"
+            fetchpriority="high"
+            decoding="async"
+          />
+
+          <img
+            src="./img/IMG_1693.jpeg"
+            alt="galery7"
+            class="galery__image"
+            loading="lazy"
+          />
+
+          <img
+            src="./img/IMG_1695.jpeg"
+            alt="galery8"
+            class="galery__image"
+            loading="lazy"
+          />
+
+          <img
+            src="./img/IMG_1700.jpeg"
+            alt="galery9"
+            class="galery__image"
+            loading="lazy"
+          />
+
+          <img
+            src="./img/IMG_1704.jpeg"
+            alt="galery10"
+            class="galery__image"
+            loading="lazy"
+          />
+
+          <img
+            src="./img/IMG_1708.jpeg"
+            alt="galery11"
+            class="galery__image"
+            loading="lazy"
+          />
+
+          <img
+            src="./img/IMG_1713.jpeg"
+            alt="photo 8"
+            class="galery__image"
+            loading="lazy"
+          />
+
+          <img
+            src="./img/IMG_1719.jpeg"
+            alt="photo 9"
+            class="galery__image"
+            loading="lazy"
+          />
+
+          <img
+            src="./img/IMG_1721.jpeg"
+            alt="photo 10"
+            class="galery__image"
+            loading="lazy"
+          />
+
+          <img
+            src="./img/IMG_1725.jpeg"
+            alt="photo 11"
+            class="galery__image"
+            loading="lazy"
+          />
+
+          <img
+            src="./img/IMG_1735.jpeg"
+            alt="photo 12"
+            class="galery__image"
+            loading="lazy"
+          />
+
+        </div>
+
+        <div class="buttons" aria-label="Керування галереєю">
+
+          <button
+            type="button"
+            class="button__left"
+            aria-label="Попередня фотографія"
+            aria-controls="galery-slides"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M15 18L9 12L15 6"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            class="button__right"
+            aria-label="Наступна фотографія"
+            aria-controls="galery-slides"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M9 18L15 12L9 6"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= TRAINERS ================= -->
+
+  <section class="trainers" id="trainers">
+
+    <div class="trainers__inner">
+
+      <div class="trainers__heading">
+
+        <h2 class="trainers__title">
+          Наші тренери
+        </h2>
+
+      </div>
+
+      <ul class="trainers__list">
+
+
+        <!-- TRAINER 01: SIRYI ROMAN -->
+
+        <li class="trainers__item">
+
+          <div class="trainers__photo">
+
+            <img
+              src="./img/ciryroman.jpg"
+              alt="Сірий Роман"
+              class="trainers__img"
+              loading="lazy"
+              decoding="async"
+            />
+
+            <span class="trainers__photo-number">01 / 03</span>
+
+          </div>
+
+          <div class="trainers__body">
+
+            <div class="trainers__info">
+
+              <h3 class="trainers__name">
+                Сірий Роман
+              </h3>
+
+            </div>
+
+            <details class="trainers__details">
+
+              <summary class="trainers__details-toggle">
+                Детальна інформація
+                <span aria-hidden="true"></span>
+              </summary>
+
+              <div class="trainers__details-content">
+
+                <div class="trainers__group">
+                  <p>Освіта: вища</p>
+
+                  <p>
+                    Навчальний заклад:
+                    Національна Академія Національної Гвардії України
+                  </p>
+                </div>
+
+                <div class="trainers__group">
+
+                  <p>Додаткова освіта:</p>
+
+                  <p>
+                    Школи: Олімпія, GOGO School, Expert X
+                  </p>
+
+                </div>
+
+                <div class="trainers__group">
+
+                  <p>
+                    Сертифікований інструктор тренажерної зали
+                    та персональний тренер для всіх вікових категорій.
+                  </p>
+
+                </div>
+
+                <div class="trainers__group">
+
+                  <h4 class="trainers__group-title">
+                    Напрямки роботи:
+                  </h4>
+
+                  <ul>
+                    <li>TRX, BOSU, HIIT, Functional</li>
+
+                    <li>
+                      Кінезітерапія та інші сучасні методики
+                    </li>
+
+                    <li>
+                      Комплексний підхід до персональних тренувань
+                    </li>
+                  </ul>
+
+                </div>
+
+                <div class="trainers__group">
+
+                  <h4 class="trainers__group-title">
+                    Спеціалізація:
+                  </h4>
+
+                  <ul>
+                    <li>Набір м’язової маси</li>
+
+                    <li>Дієтологія та жироспалювання</li>
+
+                    <li>
+                      Реабілітація в тренажерному залі,
+                      військової реабілітаціїя.
+                    </li>
+
+                    <li>корекції порушень постави,</li>
+
+                    <li>
+                      методик відновлення після травм та лікування дистрофії.
+                    </li>
+                  </ul>
+
+                </div>
+
+                <p class="trainers__note">
+                  Роман поєднує спортивну підготовку з глибоким
+                  знанням реабілітаційних технік, що дозволяє йому ефективно
+                  працювати як зі спортсменами, так і з людьми,
+                  які відновлюються після травм.
+                </p>
+
+              </div>
+
+            </details>
+
+            <a href="#contacts" class="trainers__contact">
+              Записатися на тренування
+              <span aria-hidden="true">↗</span>
+            </a>
+
+          </div>
+
+        </li>
+
+
+        <!-- TRAINER 02: LYTVYN OLENA -->
+
+        <li class="trainers__item">
+
+          <div class="trainers__photo">
+
+            <img
+              src="./img/lytvynolena.jpg"
+              alt="Литвин Олена"
+              class="trainers__img"
+              loading="lazy"
+              decoding="async"
+            />
+
+            <span class="trainers__photo-number">02 / 03</span>
+
+          </div>
+
+          <div class="trainers__body">
+
+            <div class="trainers__info">
+
+              <h3 class="trainers__name">
+                Литвин Олена
+              </h3>
+
+            </div>
+
+            <details class="trainers__details">
+
+              <summary class="trainers__details-toggle">
+                Детальна інформація
+                <span aria-hidden="true"></span>
+              </summary>
+
+              <div class="trainers__details-content">
+
+                <div class="trainers__group">
+
+                  <p>Освіта:</p>
+
+                  <ul>
+                    <li>Вища: тренерська діяльність</li>
+
+                    <li>
+                      Навчальний заклад:
+                      Національний університет фізичного виховання
+                      та спорту України
+                    </li>
+                  </ul>
+
+                </div>
+
+                <div class="trainers__group">
+
+                  <p>
+                    Додаткова освіта: GOGO School
+                  </p>
+
+                </div>
+
+                <div class="trainers__group trainers__group--wide">
+
+                  <h4 class="trainers__group-title">
+                    Послуги:
+                  </h4>
+
+                  <ul>
+
+                    <li>
+                      Робота з жіночою аудиторією:
+
+                      <ul>
+
+                        <li>
+                          Розробка програм тренувань з урахуванням
+                          фізіологічних особливостей жінок
+                        </li>
+
+                        <li>
+                          Програми для корекції фігури, підвищення
+                          тонусу м’язів, покращення гнучкості
+                          і загального самопочуття
+                        </li>
+
+                        <li>
+                          Особлива увага до зміцнення м’язів кора,
+                          спини та тазового дна для профілактики
+                          та підтримки здоров’я
+                        </li>
+
+                        <li>
+                          Кардіо та функціональні тренування
+                          для ефективного спалювання жиру
+                          та покращення витривалості
+                        </li>
+
+                        <li>
+                          Мотиваційна підтримка і контроль прогресу
+                          для досягнення поставлених цілей.
+                        </li>
+
+                      </ul>
+
+                    </li>
+
+                  </ul>
+
+                </div>
+
+              </div>
+
+            </details>
+
+            <a href="#contacts" class="trainers__contact">
+              Записатися на тренування
+              <span aria-hidden="true">↗</span>
+            </a>
+
+          </div>
+
+        </li>
+
+
+        <!-- TRAINER 03: KHARCHENKO YULIIA -->
+
+        <li class="trainers__item">
+
+          <div class="trainers__photo">
+
+            <img
+              src="./img/harchenkoulia.jpg"
+              alt="Харченко Юлія"
+              class="trainers__img"
+              loading="lazy"
+              decoding="async"
+            />
+
+            <span class="trainers__photo-number">03 / 03</span>
+
+          </div>
+
+          <div class="trainers__body">
+
+            <div class="trainers__info">
+
+              <h3 class="trainers__name">
+                Харченко Юлія
+              </h3>
+
+            </div>
+
+            <details class="trainers__details">
+
+              <summary class="trainers__details-toggle">
+                Детальна інформація
+                <span aria-hidden="true"></span>
+              </summary>
+
+              <div class="trainers__details-content">
+
+                <div class="trainers__group">
+
+                  <p>Персональний тренер</p>
+
+                  <p>Освіта: вища</p>
+
+                  <p>
+                    Навчальний заклад:
+                    Національний педагогічний університет
+                    ім. М. П. Драгоманова
+                  </p>
+
+                </div>
+
+                <div class="trainers__group">
+
+                  <p>Додаткова освіта:</p>
+
+                  <ul>
+
+                    <li>
+                      UNPF School “Next Level”.
+                      Тренер тренажерного залу (очне навчання).
+                    </li>
+
+                    <li>
+                      GOGO School. Курс “TRX Trainer”.
+                      Курс “Платформа BOSU”
+                    </li>
+
+                  </ul>
+
+                </div>
+
+                <div class="trainers__group trainers__group--wide">
+
+                  <h4 class="trainers__group-title">
+                    Послуги:
+                  </h4>
+
+                  <ul>
+
+                    <li>Групові та індивідуальні тренування</li>
+
+                    <li>
+                      Корекція фігури / схуднення / набір мʼязової маси
+                    </li>
+
+                    <li>
+                      Безпечні тренування при діастазі, після пологів
+                    </li>
+
+                    <li>
+                      Формування красивого, підтягнутого тіла
+                    </li>
+
+                    <li>
+                      Тренування зі всіма віковими категоріями
+                    </li>
+
+                  </ul>
+
+                </div>
+
+                <p class="trainers__note">
+                  Робимо не просто тренування, а результат
+                </p>
+
+                <p class="trainers__note">
+                  Почнімо змінювати тіло разом
+                </p>
+
+              </div>
+
+            </details>
+
+            <a href="#contacts" class="trainers__contact">
+              Записатися на тренування
+              <span aria-hidden="true">↗</span>
+            </a>
+
+          </div>
+
+        </li>
+
+
+<!-- TRAINER 04: YEVHEN -->
+
+<li class="trainers__item">
+
+  <div class="trainers__photo">
+
+    <img
+      src="./img/trainer.JPEG"
+      alt="Євген — тренер Grey Wolf"
+      class="trainers__img"
+      loading="lazy"
+      decoding="async"
+    />
+
+    <span class="trainers__photo-number">04 / 04</span>
+
+  </div>
+
+  <div class="trainers__body">
+
+    <div class="trainers__info">
+
+      <p class="trainers__role">
+        ТРЕНЕР GREY WOLF
+      </p>
+
+      <h3 class="trainers__name">
+        ЄВГЕН
+      </h3>
+
+      <p class="trainers__description">
+        Євген працює з клієнтами різного рівня фізичної підготовки,
+        допомагаючи грамотно будувати тренувальний процес,
+        досягати поставлених цілей та формувати здорові звички.
+      </p>
+
+    </div>
+
+    <details class="trainers__details">
+
+      <summary class="trainers__details-toggle">
+        Освіта та спеціалізація
+        <span aria-hidden="true"></span>
+      </summary>
+
+      <div class="trainers__details-content">
+
+        <div class="trainers__group">
+
+          <h4 class="trainers__group-title">
+            Освіта:
+          </h4>
+
+          <p>
+            Національний університет фізичного виховання і спорту України
+          </p>
+
+        </div>
+
+        <div class="trainers__group">
+
+          <h4 class="trainers__group-title">
+            Спеціалізація:
+          </h4>
+
+          <p>
+            Фітнес та рекреація
+          </p>
+
+        </div>
+
+        <div class="trainers__group">
+
+          <h4 class="trainers__group-title">
+            Додаткова освіта:
+          </h4>
+
+          <p>
+            47 Coach Academy
+          </p>
+
+        </div>
+
+        <div class="trainers__group trainers__group--wide">
+
+          <h4 class="trainers__group-title">
+            Спеціалізація:
+          </h4>
+
+          <ul>
+            <li>Набір м’язової маси</li>
+            <li>Розвиток сили</li>
+            <li>Покращення фізичної форми</li>
+            <li>Формування правильних тренувальних звичок</li>
+          </ul>
+
+        </div>
+
+        <p class="trainers__note">
+          Його мета — не просто тренування, а твій прогрес,
+          сильніше тіло, впевненість у собі та результат,
+          яким ти будеш пишатися.
+        </p>
+
+        <p class="trainers__note">
+          GREY WOLF
+          <br />
+          Сильніші разом.
+        </p>
+
+      </div>
+
+    </details>
+
+    <a href="#contacts" class="trainers__contact">
+      Записатися на тренування
+      <span aria-hidden="true">↗</span>
+    </a>
+
+  </div>
+
+</li>
+
+
+      </ul>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= PRICING ================= -->
+
+  <section class="pricing" id="price">
+
+    <div class="pricing__inner">
+
+      <!-- HEADER -->
+
+      <div class="pricing__header">
+
+        <div>
+
+          <p class="pricing__eyebrow">
+            СПОРТИВНОГО КЛУБУ
+          </p>
+
+          <h2 class="pricing__title">
+            ПРАЙС
+          </h2>
+
+          <p class="pricing__description">
+            GREY WOLF
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <!-- PERIOD SWITCH -->
+
+      <div class="pricing__switch" aria-label="Період абонемента">
+
+        <button
+          type="button"
+          class="pricing__switch-btn active"
+          data-target="month"
+        >
+          1 місяць
+        </button>
+
+        <button
+          type="button"
+          class="pricing__switch-btn"
+          data-target="half"
+        >
+          6 місяців
+        </button>
+
+        <button
+          type="button"
+          class="pricing__switch-btn"
+          data-target="year"
+        >
+          12 місяців
+        </button>
+
+      </div>
+
+
+      <!-- ================= MONTHLY ================= -->
+
+      <div class="pricing__content active" id="month">
+
+        <div class="pricing__period-heading">
+          <span>1.</span>
+
+          <div>
+            <h3>МІСЯЧНІ АБОНЕМЕНТИ</h3>
+          </div>
+        </div>
+
+        <ul class="pricing__list pricing__list--monthly">
+
+          <li class="pricing__item">
+            <div class="pricing__item-info">
+              <h4>БЕЗЛІМІТНИЙ</h4>
+            </div>
+
+            <div class="pricing__price">
+              <strong>1 300</strong>
+              <span>грн</span>
+            </div>
+          </li>
+
+          <li class="pricing__item">
+            <div class="pricing__item-info">
+              <h4>ДЕННИЙ</h4>
+              <p>(відвідування до 14:00)</p>
+            </div>
+
+            <div class="pricing__price">
+              <strong>950</strong>
+              <span>грн</span>
+            </div>
+          </li>
+
+          <li class="pricing__item">
+            <div class="pricing__item-info">
+              <h4>СТУДЕНТСЬКИЙ</h4>
+              <p>(з 14:00 до 18:00)</p>
+            </div>
+
+            <div class="pricing__price">
+              <strong>900</strong>
+              <span>грн</span>
+            </div>
+          </li>
+
+          <li class="pricing__item">
+            <div class="pricing__item-info">
+              <h4>ПЕНСІЙНИЙ</h4>
+              <p>(12 занять, з 11:00 до 14:00)</p>
+            </div>
+
+            <div class="pricing__price">
+              <strong>600</strong>
+              <span>грн</span>
+            </div>
+          </li>
+
+          <li class="pricing__item">
+            <div class="pricing__item-info">
+              <h4>8 ЗАНЯТЬ</h4>
+            </div>
+
+            <div class="pricing__price">
+              <strong>850</strong>
+              <span>грн</span>
+            </div>
+          </li>
+
+          <li class="pricing__item pricing__item--military">
+            <div class="pricing__item-info">
+              <h4>ДЛЯ ВІЙСЬКОВОСЛУЖБОВЦІВ</h4>
+            </div>
+
+            <div class="pricing__price">
+              <strong>600</strong>
+              <span>грн</span>
+            </div>
+          </li>
+
+        </ul>
+
+      </div>
+
+
+      <!-- ================= HALF YEAR ================= -->
+
+      <div class="pricing__content" id="half">
+
+        <div class="pricing__period-heading">
+          <span>2.</span>
+
+          <div>
+            <h3>ПІВРІЧНІ АБОНЕМЕНТИ</h3>
+          </div>
+        </div>
+
+        <ul class="pricing__list pricing__list--compact">
+
+          <li class="pricing__item">
+            <div class="pricing__item-info">
+              <h4>БЕЗЛІМІТНИЙ</h4>
+            </div>
+
+            <div class="pricing__price">
+              <strong>6 500</strong>
+              <span>грн</span>
+            </div>
+          </li>
+
+          <li class="pricing__item">
+            <div class="pricing__item-info">
+              <h4>ДЕННИЙ</h4>
+            </div>
+
+            <div class="pricing__price">
+              <strong>4 750</strong>
+              <span>грн</span>
+            </div>
+          </li>
+
+          <li class="pricing__item">
+            <div class="pricing__item-info">
+              <h4>СТУДЕНТСЬКИЙ</h4>
+            </div>
+
+            <div class="pricing__price">
+              <strong>4 500</strong>
+              <span>грн</span>
+            </div>
+          </li>
+
+        </ul>
+
+      </div>
+
+
+      <!-- ================= YEAR ================= -->
+
+      <div class="pricing__content" id="year">
+
+        <div class="pricing__period-heading">
+          <span>3.</span>
+
+          <div>
+            <h3>РІЧНІ АБОНЕМЕНТИ</h3>
+          </div>
+        </div>
+
+        <ul class="pricing__list pricing__list--compact">
+
+          <li class="pricing__item">
+            <div class="pricing__item-info">
+              <h4>БЕЗЛІМІТНИЙ</h4>
+            </div>
+
+            <div class="pricing__price">
+              <strong>13 000</strong>
+              <span>грн</span>
+            </div>
+          </li>
+
+          <li class="pricing__item">
+            <div class="pricing__item-info">
+              <h4>ДЕННИЙ</h4>
+            </div>
+
+            <div class="pricing__price">
+              <strong>9 500</strong>
+              <span>грн</span>
+            </div>
+          </li>
+
+          <li class="pricing__item">
+            <div class="pricing__item-info">
+              <h4>СТУДЕНТСЬКИЙ</h4>
+            </div>
+
+            <div class="pricing__price">
+              <strong>9 000</strong>
+              <span>грн</span>
+            </div>
+          </li>
+
+        </ul>
+
+      </div>
+
+
+      <!-- ================= ADDITIONAL OFFERS ================= -->
+
+      <div class="pricing__offers">
+
+        <!-- REHABILITATION -->
+
+        <article class="pricing__rehab">
+
+          <div class="pricing__rehab-label">
+            GREY WOLF
+          </div>
+
+          <div class="pricing__rehab-content">
+
+            <div>
+              <h3 style="max-width: 500px;">
+                4. РЕАБІЛІТАЦІЯ ДЛЯ ВІЙСЬКОВИХ -
+                БЕЗКОШТОВНА
+              </h3>
+            </div>
+
+          </div>
+
+        </article>
+
+
+        <!-- DISCOUNTS -->
+
+        <div class="pricing__discounts">
+
+          <div class="pricing__section-heading">
+
+            <div>
+              <h3>
+                ДОДАТКОВІ ЗНИЖКИ - 20%
+              </h3>
+            </div>
+
+          </div>
+
+          <ul class="pricing__discount-list">
+
+            <li>
+              <p>Багатодітним родинам;</p>
+            </li>
+
+            <li>
+              <p>Членам сімей загиблих військовослужбовців;</p>
+            </li>
+
+            <li>
+              <p>Людям з інвалідністю;</p>
+            </li>
+
+            <li>
+              <p>
+                “Родинний 3+” - знижка для кожного третього
+                та наступного члена родини;
+              </p>
+            </li>
+
+            <li>
+              <p>
+                “Приведи друга” — знижка для тебе та твого друга.
+              </p>
+            </li>
+
+          </ul>
+
+        </div>
+
+      </div>
+
+
+      <!-- ================= SINGLE VISITS ================= -->
+
+      <div class="pricing__services">
+
+        <div class="pricing__single">
+
+          <div class="pricing__section-heading">
+
+            <div>
+              <h3>5. РАЗОВІ ВІДВІДУВАННЯ</h3>
+            </div>
+
+          </div>
+
+          <div class="pricing__service-row">
+
+            <h4>
+              РАЗОВЕ ЗАНЯТТЯ В ТРЕНАЖЕРНОМУ ЗАЛІ
+            </h4>
+
+            <div class="pricing__price">
+              <strong>250</strong>
+              <span>грн</span>
+            </div>
+
+          </div>
+
+          <div class="pricing__service-row">
+
+            <h4>
+              РАЗОВЕ ЗАНЯТТЯ З ТРЕНЕРОМ
+            </h4>
+
+            <div class="pricing__price">
+              <strong>400</strong>
+              <span>грн</span>
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- TRAINER SERVICES -->
+
+        <div class="pricing__coaching">
+
+          <div class="pricing__section-heading">
+
+            <div>
+              <h3>6. ПОСЛУГИ ТРЕНЕРА</h3>
+
+              <p>
+                Послуги тренера оплачуються додатково
+                до вартості абонемента.
+              </p>
+            </div>
+
+          </div>
+
+          <h4 class="pricing__format-title">
+            ФОРМАТ СУПРОВОДУ:
+          </h4>
+
+          <div class="pricing__frequency-grid">
+
+            <!-- TWO TIMES A WEEK -->
+
+            <div class="pricing__frequency">
+
+              <h4>2 рази на тиждень</h4>
+
+              <div class="pricing__frequency-row">
+
+                <div>
+                  <span>Індивідуальний місячний супровід</span>
+                </div>
+
+                <strong>
+                  2 800 <small>грн</small>
+                </strong>
+
+              </div>
+
+              <div class="pricing__frequency-row">
+
+                <div>
+                  <span>Груповий місячний супровід</span>
+                </div>
+
+                <strong>
+                  1 600 <small>грн</small>
+                </strong>
+
+              </div>
+
+            </div>
+
+
+            <!-- THREE TIMES A WEEK -->
+
+            <div class="pricing__frequency">
+
+              <h4>3 рази на тиждень</h4>
+
+              <div class="pricing__frequency-row">
+
+                <div>
+                  <span>Індивідуальний місячний супровід</span>
+                </div>
+
+                <strong>
+                  4 200 <small>грн</small>
+                </strong>
+
+              </div>
+
+              <div class="pricing__frequency-row">
+
+                <div>
+                  <span>Груповий місячний супровід</span>
+                </div>
+
+                <strong>
+                  2 400 <small>грн</small>
+                </strong>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- NOTE -->
+
+      <div class="pricing__note">
+
+        <span>Примітка</span>
+
+        <p>
+          Зупинка абонемента дозволена лише для місячних
+          абонементів: безлімітного, денного та студентського
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= HISTORY ================= -->
+
+  <section class="story" id="history">
+
+    <div class="story__hero">
+
+      <img
+        src="./img/opening.jpg"
+        alt=""
+        class="story__hero-image"
+      />
+
+      <div class="story__overlay"></div>
+
+      <div class="story__content">
+
+        <h2 class="story__title">
+          Історія Створення
+        </h2>
+
+      </div>
+
+    </div>
+
+
+    <!-- STORY OF THE BROTHERS -->
+
+    <div class="story__section story__section--first reveal">
+
+      <div class="story__text">
+
+        <p>
+          Я той хто не зупиняється на досягнутому, а постійно
+          рухаюся до вдосконалення кращої версії себе!
+          Ще з дитинства ми з братом Володимиром не мали
+          доступу до сучасного спортивного обладнання.
+          Але це нас не зупиняло – ми створювали свій інвентар
+          власними руками. Саморобний турнік, дерев'яні гантелі,
+          боксерська груша – ці речі стали нашими інструментами
+          для тренувань. Вони символізували нашу наполегливість,
+          творчий підхід і бажання розвиватися, незважаючи
+          на відсутність ресурсів.
+        </p>
+
+        <p>
+          11 вересня 2022 р. всі мої цілі, переконання та сили
+          були розбиті найстрашнішою новиною — мого рідного
+          брата Володимира не стало, він загинув у бою.
+          Це стало переломним моментом у моєму житті.
+          До життя мене повернула ідея продовження памʼяті
+          брата — втілення нашої спільної мрії дитинства
+          відкрити тренажерну залу.
+        </p>
+
+        <p>
+          Я, з підтримкою родини, створив тренажерну залу
+          на честь мого брата, загиблого гвардійця офіцера
+          Нацгвардії України “Червона Калина”,
+          Володимира Сірого на псевдо “Вовк”.
+          На одній зі стін зали виконано стінопис
+          із зображенням Володимира Сірого та вовка —
+          символу героїзму, що надихає кожного відвідувача.
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <!-- BIOGRAPHY OF VOLODYMYR -->
+
+    <div class="story__section story__section--reverse reveal">
+
+      <div class="story__image">
+
+        <img
+          src="./img/vovk-after.jpg"
+          alt=""
+          loading="lazy"
+        />
+
+      </div>
+
+      <div class="story__text">
+
+        <p>
+          Офіцер, випускник Національної академії Нацгвардії
+          України, Володимир Сірий служив у 8-му полку
+          оперативного призначення НГУ, брав участь у боях
+          в зоні проведення ООС. Після початку повномасштабного
+          вторгнення ворога виконував бойові завдання
+          у Сєвєродонецьку, Сіверську, Білогорівці.
+        </p>
+
+        <p>
+          Володимир загинув 11 вересня 2022 року під час
+          штурмових дій у районі Білогорівки, що на Луганщині.
+          Посмертно нагороджений орденом «За мужність»
+          ІІІ ступеня.
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <!-- PHOTO -->
+
+    <div class="story__fullscreen reveal">
+
+      <img
+        src="./img/vovk-before.jpg"
+        alt=""
+        class="story__fullscreen-image"
+        loading="lazy"
+      />
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= CONTACTS ================= -->
+
+  <section class="contact" id="contacts">
+
+    <div class="contact__inner">
+
+      <!-- HEADER -->
+
+      <div class="contact__hero">
+
+        <div class="contact__heading">
+
+          <span class="contact__subtitle">
+            GREY WOLF
+          </span>
+
+          <h2 class="contact__title">
+            Завітай<br />до нас
+          </h2>
+
+        </div>
+
+        <p class="contact__text">
+          Місце, де тренування стають способом життя.
+          Чекаємо на тебе щодня.
+        </p>
+
+      </div>
+
+
+      <!-- MAP AND INFORMATION -->
+
+      <div class="contact__grid">
+
+        <div class="contact__map">
+
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2551.608717330405!2d31.77569998700685!3d50.24321442892741!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d44da4b479c0c5%3A0x24e185999f5240f5!2sGrey%20Wolf!5e0!3m2!1suk!2sua!4v1760880689106!5m2!1suk!2sua"
+            loading="lazy"
+            allowfullscreen
+            title="Розташування спортивного клубу Grey Wolf"
+          ></iframe>
+
+          <a
+            href="https://www.google.com/maps/place/Grey+Wolf/@50.2432144,31.7757,17z"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact__map-link"
+          >
+            Відкрити Google Maps →
+          </a>
+
+        </div>
+
+
+        <div class="contact__info">
+
+          <!-- LOCATION -->
+
+          <article class="contact-card">
+
+            <span class="contact-card__label">
+              Локація
+            </span>
+
+            <h3>Grey Wolf Gym</h3>
+
+            <p>м. Яготин</p>
+
+          </article>
+
+
+          <!-- TODAY STATUS -->
+
+          <article class="contact-card contact-card--status">
+
+            <span class="contact-card__label">
+              Сьогодні
+            </span>
+
+            <div class="contact-card__status">
+
+              <span class="status-dot"></span>
+
+              <h3 id="today-status">
+                Відкрито
+              </h3>
+
+            </div>
+
+            <p id="today-time">
+              08:30 — 21:00
+            </p>
+
+          </article>
+
+
+          <!-- PHONE -->
+
+          <article class="contact-card">
+
+            <span class="contact-card__label">
+              Телефон
+            </span>
+
+            <a
+              class="contact-phone"
+              href="tel:+380683520707"
+            >
+              +38 (068) 352 07 07
+            </a>
+
+          </article>
+
+        </div>
+
+      </div>
+
+
+      <!-- BOTTOM INFORMATION -->
+
+      <div class="contact__bottom">
+
+
+        <!-- WORKING HOURS -->
+
+        <div class="contact__hours">
+
+          <div class="hours-card">
+
+            <span class="hours-card__label">
+              Графік роботи
+            </span>
+
+            <div class="hours-row">
+              <span>Понеділок — П'ятниця</span>
+              <strong>08:30 — 21:00</strong>
+            </div>
+
+            <div class="hours-row">
+              <span>Субота — Неділя</span>
+              <strong>10:00 — 20:00</strong>
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- SOCIAL NETWORKS -->
+
+        <div class="contact__social">
+
+          <a
+            href="https://www.instagram.com/gym_grey_wolf/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-card"
+          >
+
+            <div class="social-card__info">
+              <span>Instagram</span>
+              <p>@gym_grey_wolf</p>
+            </div>
+
+            <span class="social-arrow" aria-hidden="true">↗</span>
+
+          </a>
+
+
+          <a
+            href="https://www.facebook.com/grey.wolf.139832"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-card"
+          >
+
+            <div class="social-card__info">
+              <span>Facebook</span>
+              <p>Grey Wolf</p>
+            </div>
+
+            <span class="social-arrow" aria-hidden="true">↗</span>
+
+          </a>
+
+
+          <a
+            href="https://www.tiktok.com/@greywolf_"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-card"
+          >
+
+            <div class="social-card__info">
+              <span>TikTok</span>
+              <p>@greywolf_</p>
+            </div>
+
+            <span class="social-arrow" aria-hidden="true">↗</span>
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= RULES ================= -->
+
+  <section class="rules-section">
+
+    <button
+      class="rules-btn"
+      type="button"
+      aria-controls="club-rules"
+      aria-expanded="false"
+    >
+      <span class="rules-btn__text">Читати правила</span>
+      <span class="rules-btn__icon" aria-hidden="true">+</span>
+    </button>
+
+
+    <div class="rules" id="club-rules">
+
+      <div class="rules__inner">
+
+        <h1>Відвідування тренажерної зали «GREY WOLF»</h1>
+
+        <p>
+          Відвідувачі тренажерного залу керуються загальними правилами
+          відвідування спортивного клубу<br>
+          При оформленні абонемента Ви погоджуєтеся з правилами
+          спортивної зали
+        </p>
+
+
+        <h2>1. Відвідувачі мають право:</h2>
+
+        <ul>
+
+          <li>
+            користуватися тренажерним залом, гардеробом,
+            роздягальними кабінами, душем та туалетом;
+          </li>
+
+          <li>
+            користуватися спортивним обладнанням та спортивним
+            інвентарем, необхідним у процесі занять.
+          </li>
+
+        </ul>
+
+
+        <p><strong>Відвідувачам рекомендується:</strong></p>
+
+        <ul>
+
+          <li>
+            перед початком занять рекомендується звернутися
+            до медичного закладу для визначення функціонального
+            стану вашого організму.
+          </li>
+
+          <li>
+            слідувати розробленій індивідуальній програмі.
+            Адміністрація не несе відповідальності за стан здоров'я
+            та можливий травматизм, якщо відвідувач займається самостійно;
+          </li>
+
+          <li>
+            дітям до 14 років займатися лише у присутності
+            персонального інструктора зі спорту чи разом із батьками;
+          </li>
+
+          <li>
+            дітям з 14 років до 16 років відвідувати залу лише
+            з письмової згоди батьків, та при відсутності протипоказань
+            із стану здоров’я. Адміністрація залу не несе відповідальності
+            за стан та безпеку дитини, при недотримання
+            останніми техніки виконання вправ та неналежного
+            використання спортивного обладнання.
+          </li>
+
+          <li>
+            мати для занять змінне чисте спортивне взуття
+            та спортивний одяг;
+          </li>
+
+          <li>
+            дотримуватись правил особистої гігієни, під час занять
+            використовувати особистий рушник, при відсутності
+            особистого рушника протирати після себе спортивний
+            інвентар (лавки, сидіння тренажерів, мати і т.д.)
+            рушниками змоченими антисептиком,
+            які находяться в залі;
+          </li>
+
+          <li>
+            зняти з себе предмети, що становлять небезпеку
+            під час занять у тренажерному залі
+            (годинник, висячі сережки тощо), прибрати з кишень
+            колючі та інші сторонні предмети;
+          </li>
+
+          <li>
+            пересуватися по залі необхідно не поспішаючи,
+            не заходячи в робочу зону інших;
+          </li>
+
+          <li>
+            вправи з максимальною вагою виконувати
+            з інструктором зі спорту або партнером;
+          </li>
+
+          <li>
+            під час вправ зі штангою використовувати замки безпеки;
+          </li>
+
+          <li>
+            виконання базових вправ (жим лежачи,
+            присідання зі штангою) потрібно проводити
+            при страховці з боку партнера чи інструктора
+            тренажерного залу;
+          </li>
+
+          <li>
+            виконання вправ з обтяженням або вагами, близькими
+            до максимальних, дозволяється лише за безпосередньої
+            страховки досвідченим партнером або інструктором
+            тренажерного залу;
+          </li>
+
+          <li>
+            з обтяженнями, штангами, гантелями слід поводитися
+            з обережністю.
+          </li>
+
+          <li>
+            Усі вправи мають виконуватися плавно, без ривків;
+          </li>
+
+          <li>
+            при виконанні базових вправ (станова тяга,
+            присідання тощо) необхідно користуватися атлетичним поясом.
+          </li>
+
+        </ul>
+
+
+        <h2>2. Відвідувачам забороняється:</h2>
+
+        <ul>
+
+          <li>
+            вести тренерську діяльність без відома чи дозволу
+            адміністрації залу;
+          </li>
+
+          <li>
+            резервувати місця у тренажерному залі;
+          </li>
+
+          <li>
+            залишати особисті речі без нагляду;
+          </li>
+
+          <li>
+            брати млинці, гантелі, грифи штанги вологими
+            або спітнілими руками. Це може призвести до вислизання
+            інвентаря з рук та його падіння;
+          </li>
+
+          <li>
+            забороняється торкатися рухомих частин блокових пристроїв;
+          </li>
+
+          <li>
+            бігати, стрибати, або відволікати увагу тих,
+            хто займається іншими способами;
+          </li>
+
+          <li>
+            займатися на несправних тренажерах. У разі виявлення
+            несправностей (надрив троса, механічні пошкодження)
+            необхідно повідомити про це адміністрацію залу;
+          </li>
+
+          <li>
+            ставити пляшки з водою на тренажери,
+            підключені до електромережі;
+          </li>
+
+          <li>
+            приступати до занять у залі при незагоєних травмах
+            та загальному нездужання;
+          </li>
+
+          <li>
+            у тренажерному залі не дозволяється займатися
+            з оголеним торсом;
+          </li>
+
+          <li>
+            самовільно користуватися кондиціонерами,
+            музичною та телеапаратурою тренажерного залу;
+          </li>
+
+          <li>
+            займатися у стані алкогольного та наркотичного сп'яніння
+            та з їх залишковими ознаками;
+          </li>
+
+          <li>
+            використовувати під час занять парфумерні запахи,
+            мазі та креми з різкими запахами.
+          </li>
+
+        </ul>
+
+
+        <h2>3. Відвідувачі зобов'язані:</h2>
+
+        <ul>
+
+          <li>
+            приступати до занять у тренажерному залі можна лише
+            після ознайомлення із цими правилами техніки безпеки;
+          </li>
+
+          <li>
+            ознайомитися з планом евакуації при пожежній небезпеці;
+          </li>
+
+          <li>
+            використовувати спортивне та інше обладнання залу
+            відповідно до його призначення та інструкції
+            щодо застосування;
+          </li>
+
+          <li>
+            повідомляти адміністратора про несправність
+            спортивного обладнання;
+          </li>
+
+          <li>
+            після заняття прибрати спортивний інвентар
+            (млинці, гантелі, штанги, інвентар тощо)
+            у спеціально відведені місця,
+            а використані одноразові склянки та пляшки – в урну.
+          </li>
+
+          <li>
+            Відвідувачі несуть матеріальну відповідальність
+            за псування інвентарю, що використовується;
+          </li>
+
+          <li>
+            дотримуватись та підтримувати громадський порядок
+            та загальноприйняті норми поведінки, поводитися поважно
+            по відношенню до інших відвідувачів;
+          </li>
+
+          <li>
+            закінчити заняття за 15 хвилин до закриття
+            тренажерної зали;
+          </li>
+
+          <li>
+            заняття в тренажерному залі дозволені тільки
+            в чистому змінному взутті, рекомендується використовувати
+            зручне закрите взуття з гумовою та нековзною підошвою.
+            Забороняється використовувати взуття на високих підборах,
+            зі шкіряною підошвою, з шипами, тренуватися босоніж
+            або у відкритому взутті;
+          </li>
+
+          <li>
+            при настанні поганого самопочуття під час занять
+            необхідно припинити тренування та повідомити
+            адміністратора про стан;
+          </li>
+
+          <li>
+            вправи із вільними вагами необхідно виконувати
+            на відстані не менше 1,5-2 метрів від скла та дзеркал;
+          </li>
+
+          <li>
+            необхідно стежити, щоб довгі і вільні деталі одягу,
+            шнурки, рушники не потрапляли на частини тренажерів,
+            що рухаються;
+          </li>
+
+          <li>
+            під час тренувань необхідно обов'язково використати рушники;
+          </li>
+
+          <li>
+            при несправності або псуванні спортивного інвентарю
+            необхідно припинити заняття та повідомити про це
+            адміністратора залу. Заняття продовжуватимуть лише
+            після усунення несправностей або заміни спортивного
+            обладнання (інвентарю).
+          </li>
+
+        </ul>
+
+
+        <div class="note">
+
+          Уразі недотримання відвідувачем вище наведених правил,
+          адміністрація залу має право зробити зауваження і вимагати
+          від нього належної поведінки. Незгода відвідувача із зауваженням
+          адміністратора, тягне за собою припинення заняття
+          для відвідувача.
+
+          Адміністрація не несе відповідальність за забуті чи втрачені
+          речі в залі чи в роздягальнях. Будьте уважні!
+          Не залишайте цінні речі без нагляду!
+
+          При оформленні абонемента Ви погоджуєтеся
+          з правилами спортивної зали
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= BACK TO TOP ================= -->
+
+  <a
+    href="#header"
+    class="to-top"
+    aria-label="Повернутися нагору"
+  >
+    <img src="./img/totop.webp" alt="To Top" />
+  </a>
+
+
+  <!-- ================= FOOTER ================= -->
+
+  <footer class="footer">
+
+    <div class="footer__inner">
+
+      <div class="footer__main">
+
+        <a href="./index.html" class="footer__logo-link">
+          <img
+            src="./img/vovklogo.webp"
+            alt="logo"
+            class="footer__logo"
+            width="100"
+            height="100"
+          />
+        </a>
+
+        <nav
+          class="footer__nav"
+          aria-label="Навігація у футері"
+        >
+
+          <ul class="footer__list">
+
+            <li class="footer__item">
+              <a href="./index.html" class="footer__link">
+                Головна
+              </a>
+            </li>
+
+            <li class="footer__item">
+              <a href="#galery" class="footer__link">
+                Галерея
+              </a>
+            </li>
+
+            <li class="footer__item">
+              <a href="#trainers" class="footer__link">
+                Тренери
+              </a>
+            </li>
+
+            <li class="footer__item">
+              <a href="#price" class="footer__link">
+                Прайс
+              </a>
+            </li>
+
+            <li class="footer__item">
+              <a href="#history" class="footer__link">
+                Історія
+              </a>
+            </li>
+
+            <li class="footer__item">
+              <a href="#contacts" class="footer__link">
+                Контакти
+              </a>
+            </li>
+
+          </ul>
+
+        </nav>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+
+  <!-- ================= SCRIPTS ================= -->
+
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"
+  ></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+
+      const revealItems = document.querySelectorAll('.reveal-item');
+
+      if (!('IntersectionObserver' in window)) {
+        revealItems.forEach(item => {
+          item.classList.add('is-visible');
+        });
+
+        return;
+      }
+
+      const observerOptions = {
+        root: null,
+        rootMargin: '0px',
+        threshold: 0.1
+      };
+
+      const observer = new IntersectionObserver((entries, observer) => {
+
+        entries.forEach(entry => {
+
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+
+        });
+
+      }, observerOptions);
+
+      revealItems.forEach(item => {
+        observer.observe(item);
+      });
+
+    });
+  </script>
+
+</body>
+</html>

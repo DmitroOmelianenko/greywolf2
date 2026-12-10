@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/greywolf2/sw.js', { scope: '/greywolf2/' })})}
